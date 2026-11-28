@@ -1,0 +1,4 @@
+traces/
+results/
+plugin/build/
+alone_ipc.json

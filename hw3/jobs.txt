@@ -1,0 +1,16 @@
+# One run_sim.py argument line per simulation; scripts/run_jobs.sh runs them in parallel.
+# reproduce.sh runs this file. Add a line for every run your report uses (one line = one results/*.json file).
+# For example, a later line can be:  --mix P --scheduler PARBS --param marking_cap=2
+# Task 1.2: every workload alone.
+--workloads h264-decode
+--workloads mcf
+--workloads milc
+--workloads lbm
+--workloads libquantum
+--workloads zeusmp
+--workloads soplex
+--workloads sphinx3
+--workloads GemsFDTD
+--workloads omnetpp
+--workloads astar
+--workloads ycsb-a

@@ -37,6 +37,10 @@ your working copy.
 and write each review in `bonus1/review-template.tex`. The paper list is on the
 course website: https://sal-research.github.io/comparch-fall-2026/homeworks.html#bonus-papers
 
+`hw3/` (DRAM and memory scheduling) runs the Ramulator 2.1 simulator, which is in
+a newer tag of the same image: `docker pull s4lbot/cs423-gem5:v25.1.0.2`. Read
+`hw3/handout.pdf` first; `hw3/README.md` has the commands.
+
 ## Policies
 
 See each handout: GenAI policy, late policy (10%/week), individual work —

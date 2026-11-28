@@ -1,0 +1,20 @@
+{
+ "P": [
+  "libquantum",
+  "libquantum",
+  "GemsFDTD",
+  "astar"
+ ],
+ "M": [
+  "h264-decode",
+  "GemsFDTD",
+  "zeusmp",
+  "soplex"
+ ],
+ "V": [
+  "milc",
+  "zeusmp",
+  "GemsFDTD",
+  "ycsb-a"
+ ]
+}
