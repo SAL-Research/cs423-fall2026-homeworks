@@ -1,0 +1,9 @@
+# Task 3: PARA as N_RH falls. Replace each P_... with your Q3.1 value of p (rounded UP to two significant digits),
+# then: bash scripts/run_jobs.sh jobs/task3.txt
+--workload Y
+--workload Y --mitigation PARA --p P_4000
+--workload Y --mitigation PARA --p P_1000
+--workload Y --mitigation PARA --p P_250
+--workload Y --mitigation PARA --p P_125
+--workload hammer
+--workload hammer --mitigation PARA --p P_1000

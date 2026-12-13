@@ -1,0 +1,5 @@
+# Task 1: the cost of refresh (mix Y). One run_sim.py argument line per run; bash scripts/run_jobs.sh jobs/task1.txt
+--workload Y --refresh off
+--workload Y
+--workload Y --refresh-rate 2
+--workload Y --refresh-rate 4

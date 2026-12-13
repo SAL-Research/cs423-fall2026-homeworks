@@ -1,0 +1,6 @@
+traces/
+results/
+infra/build/
+plugin/build/
+tables.md
+__pycache__/

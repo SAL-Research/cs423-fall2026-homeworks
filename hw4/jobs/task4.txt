@@ -1,0 +1,6 @@
+# Task 4: RowPress-aware PARA at N_RH = 500 (mix Y). Build your plugin first: bash scripts/build_plugin.sh
+# then: bash scripts/run_jobs.sh jobs/task4.txt
+--workload Y --mitigation PARA --p 0.067
+--workload Y --mitigation PARA --p 0.092 --tmro 96
+--workload Y --mitigation PARA --p 0.16 --tmro 636
+--workload Y --mitigation PARAWeighted --p 0.067

@@ -41,6 +41,9 @@ course website: https://sal-research.github.io/comparch-fall-2026/homeworks.html
 a newer tag of the same image: `docker pull s4lbot/cs423-gem5:v25.1.0.2`. Read
 `hw3/handout.pdf` first; `hw3/README.md` has the commands.
 
+`hw4/` (DRAM refresh and read disturbance) also runs Ramulator 2.1 in the
+`v25.1.0.2` image. Read `hw4/handout.pdf` first; `hw4/README.md` has the commands.
+
 ## Policies
 
 See each handout: GenAI policy, late policy (10%/week), individual work —
